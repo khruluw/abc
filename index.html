@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050805">
+  <title>APRIL Incident Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="prank-body">
+  <canvas id="breakup-canvas" aria-hidden="true"></canvas>
+
+  <main class="site-shell" id="shell">
+    <header class="shell-topbar">
+      <div class="shell-brand">
+        <span class="brand-led" aria-hidden="true"></span>
+        <div>
+          <p class="shell-title">SECURITY LOCKDOWN</p>
+          <p class="shell-subtitle">edge node 04 / live anomaly trace / forensic stream</p>
+        </div>
+      </div>
+      <div class="shell-chips">
+        <span class="chip" id="session-chip">Session: warm start</span>
+        <span class="chip" id="uptime-chip">Uptime: 00:00:00</span>
+        <span class="chip" id="mode-chip">Mode: passive monitor</span>
+      </div>
+    </header>
+
+    <section class="shell-grid">
+      <section class="terminal-panel">
+        <div class="terminal-screen" id="terminal" aria-live="polite"></div>
+        <div class="terminal-prompt">
+          <span>apr-console@node-04:~$ watch --stream incident.log</span>
+          <span class="cursor" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <aside class="status-column">
+        <section class="panel">
+          <p class="panel-label">Telemetry</p>
+          <div class="stat-row">
+            <span>Link integrity</span>
+            <strong id="integrity">stable</strong>
+          </div>
+          <div class="stat-row">
+            <span>Packet loss</span>
+            <strong id="packet-loss">0.2%</strong>
+          </div>
+          <div class="stat-row">
+            <span>Analyzer</span>
+            <strong id="analyzer">baseline</strong>
+          </div>
+          <div class="stat-row">
+            <span>Containment</span>
+            <strong id="containment">armed</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p class="panel-label">Recent Trace</p>
+          <div class="trace-stack" id="trace-list"></div>
+        </section>
+
+        <section class="panel">
+          <p class="panel-label">Incident State</p>
+          <div class="incident-banner" id="incident-banner">
+            <div>
+              <strong>Escalation Triggered</strong>
+              <span>Unauthorized pattern persisted for three consecutive sweeps. Local node shifted to lockdown.</span>
+            </div>
+            <em>SEV-2</em>
+          </div>
+          <div class="trace-stack notes" id="notes-list"></div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <section class="reveal-wall" id="reveal-wall" aria-hidden="true">
+    <div class="reveal-card">
+      <p class="reveal-kicker">incident resolved</p>
+      <div class="reveal-copy">
+        <div class="reveal-line">
+          <span style="--delay:0">A</span>
+          <span style="--delay:1">P</span>
+          <span style="--delay:2">R</span>
+          <span style="--delay:3">I</span>
+          <span style="--delay:4">L</span>
+        </div>
+        <div class="reveal-line">
+          <span style="--delay:5">F</span>
+          <span style="--delay:6">O</span>
+          <span style="--delay:7">O</span>
+          <span style="--delay:8">L</span>
+          <span style="--delay:9">.</span>
+        </div>
+      </div>
+      <p class="reveal-subline">Gotcha!!</p>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
